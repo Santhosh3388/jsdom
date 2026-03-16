@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payments Platform</title>
+<link rel="stylesheet" href="stripe.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <a href="https://stripe.com/in" target="_blank">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMK_S_drO76J2LSj7hGxFhYgYY-XqKDQHdpQ&s" width="100%" height="700px" alt="Payments Platform Banner">
+    </a>
+
+    <nav class="navbar">
+        <div class="logo">stripe</div>
+
+        <ul class="nav-links">
+            <li><a href="https://stripe.com/in">Products</a></li>
+            <li><a href="https://stripe.com/in">Solutions</a></li>
+            <li><a href="https://stripe.com/in">Developers</a></li>
+            <li><a href="https://stripe.com/in">Pricing</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <button class="login">Sign in</button>
+            <button class="start">Start now</button>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Financial infrastructure to grow your revenue. Accept payments, offer financial services and <br>
+             implement custom revenue models – from your first transaction to your billionth.</h1>
+        <p>Millions of companies use our platform to accept payments and manage business online.</p>
+
+        <div class="hero-buttons">
+            <button class="start">Start now</button>
+            <button class="contact">Contact sales</button>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <a href="https://stripe.com/in" target="_blank">
+            <img src="https://via.placeholder.com/600x400" alt="Payments Platform Hero Image">
+        </a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <h2>Unified payments platform</h2>
+
+    <div class="feature-grid">
+        <div class="feature">
+            <h3>Accept payments</h3>
+            <p>Cards, wallets, bank transfers and more.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Global coverage</h3>
+            <p>Support for 135+ currencies worldwide.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Fraud protection</h3>
+            <p>Advanced machine learning detection.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Recurring billing</h3>
+            <p>Subscriptions and invoices easily.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DEVELOPERS -->
+<section class="developers">
+    <div class="dev-text">
+        <h2>Built for developers</h2>
+        <p>Powerful APIs and SDKs to integrate payments in minutes.</p>
+    </div>
+
+    <div class="dev-code">
+<pre>
+const stripe = require("stripe")("API_KEY");
+
+const paymentIntent = await stripe.paymentIntents.create({
+  amount: 2000,
+  currency: "usd",
+});
+</pre>
+    </div>
+</section>
+
+<!-- BUSINESS SECTION -->
+<section class="business">
+    <h2>Grow your business globally</h2>
+    <p>Handle payments, subscriptions, invoicing, and revenue analytics.</p>
+
+    <div class="business-grid">
+        <div class="box">Online Payments</div>
+        <div class="box">Subscriptions</div>
+        <div class="box">Marketplace payouts</div>
+        <div class="box">Revenue reporting</div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Start building today</h2>
+    <button class="start">Create account</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>Products</h4>
+            <p>Payments</p>
+            <p>Billing</p>
+            <p>Connect</p>
+        </div>
+
+        <div>
+            <h4>Developers</h4>
+            <p>Documentation</p>
+            <p>API reference</p>
+        </div>
+
+        <div>
+            <h4>Company</h4>
+            <p>About</p>
+            <p>Careers</p>
+        </div>
+    </div>
+
+    <p class="copyright">© 2026 PayFlow</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
